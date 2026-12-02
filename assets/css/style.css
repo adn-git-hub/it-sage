@@ -30,26 +30,21 @@ border-bottom:3px solid #104d73;
 
 }
 
-header.primary .hgroup{
-  width: 70%;
-}
 
-header.primary nav{
-  width: 30%;
-}
-
-header.primary nav ul{
+ nav ul{
 list-style-type:none;
 margin:0;
+padding: 0;
+overflow: hidden;
 
 }
-header.primary nav ul li{
+ nav ul li{
 
-margin-bottom:10px;
+  float: left;
 
 }
 
-header.primary nav ul li a{
+ nav ul li a{
 display:block;
 color:#ffffff;
 text-decoration:none;
@@ -63,7 +58,7 @@ transition:.5s;
 
 }
 
-header.primary nav a:hover{
+nav a:hover{
   text-decoration:underline;
   background-color:#000000;
 }
